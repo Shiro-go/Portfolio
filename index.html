@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shiro | Systems-Oriented Game Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Shiro, a systems-oriented game developer focused on rendering, performance, and low-level development."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-noise"></div>
+  <div class="background-grid"></div>
+  <div class="background-glow glow-1"></div>
+  <div class="background-glow glow-2"></div>
+
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="#hero" class="brand">SHIRO</a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#focus">Focus</a>
+        <a href="#projects">Projects</a>
+        <a href="#leadership">Leadership</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero container">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">SYSTEMS • RENDERING • PERFORMANCE</p>
+        <h1>Systems-Oriented<br />Game Developer</h1>
+        <p class="hero-text">
+          I build performance-focused tools, rendering projects, and low-level
+          game systems in C, Python, and C#.
+        </p>
+
+        <div class="hero-tags">
+          <span>C</span>
+          <span>Rendering</span>
+          <span>Performance</span>
+          <span>Game Development</span>
+          <span>Systems</span>
+        </div>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">View Projects</a>
+          <a class="button button-secondary" href="#contact">Contact</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="hero-card glass-card">
+          <div class="hero-card-top">
+            <span class="status-dot"></span>
+            <span>Available for internships, projects, and game tech opportunities</span>
+          </div>
+
+          <img
+            src="assets/images/tmp.png"
+            alt="Placeholder visual for portfolio project preview"
+          />
+
+          <div class="hero-card-bottom">
+            <div>
+              <p class="label">Current focus</p>
+              <h2>Engine logic, rendering, and architecture</h2>
+            </div>
+
+            <div class="stat-grid">
+              <article>
+                <span class="stat-value">C</span>
+                <span class="stat-label">Core language</span>
+              </article>
+              <article>
+                <span class="stat-value">200+</span>
+                <span class="stat-label">FPS after optimization</span>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <div class="section-heading reveal">
+        <p class="section-kicker">About</p>
+        <h2>Building what matters under the surface.</h2>
+      </div>
+
+      <div class="about-grid">
+        <article class="glass-card reveal">
+          <p>
+            I am a game developer with a strong interest in backend engineering,
+            low-level programming, and performance-oriented systems.
+          </p>
+          <p>
+            What drives me most is understanding how software works internally:
+            memory management, rendering pipelines, architecture, and the
+            decisions that turn a slow system into an efficient one.
+          </p>
+        </article>
+
+        <article class="glass-card reveal">
+          <p>
+            I enjoy building engines, tools, and technical game projects where
+            control and optimization matter more than abstraction.
+          </p>
+          <p>
+            I am especially interested in studios that build games with care,
+            strong identity, and a real connection to their community.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="focus" class="section container">
+      <div class="section-heading reveal">
+        <p class="section-kicker">Technical Focus</p>
+        <h2>Core areas I work in.</h2>
+      </div>
+
+      <div class="focus-grid">
+        <article class="glass-card reveal">
+          <h3>Low-Level Development</h3>
+          <ul>
+            <li>C programming</li>
+            <li>Memory management</li>
+            <li>Data structures</li>
+            <li>Makefiles</li>
+            <li>System-oriented project structure</li>
+          </ul>
+        </article>
+
+        <article class="glass-card reveal">
+          <h3>Rendering & Game Tech</h3>
+          <ul>
+            <li>Raycasting</li>
+            <li>3D rendering fundamentals</li>
+            <li>Camera systems</li>
+            <li>Rendering pipeline understanding</li>
+            <li>Performance-oriented iteration</li>
+          </ul>
+        </article>
+
+        <article class="glass-card reveal">
+          <h3>Development Tools</h3>
+          <ul>
+            <li>Git</li>
+            <li>Linux</li>
+            <li>GTK3</li>
+            <li>Pygame</li>
+            <li>Unity</li>
+            <li>Pyxel</li>
+          </ul>
+        </article>
+
+        <article class="glass-card reveal">
+          <h3>Other Languages</h3>
+          <ul>
+            <li>C#</li>
+            <li>Python</li>
+            <li>Octave</li>
+            <li>JavaScript</li>
+            <li>SQL</li>
+            <li>Bash / HTML / CSS / OCaml</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <div class="section-heading reveal">
+        <p class="section-kicker">Featured Projects</p>
+        <h2>Technical work worth showing.</h2>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card glass-card reveal featured-project">
+          <div class="project-image">
+            <img src="assets/images/tmp.png" alt="Placeholder image for 3D renderer project" />
+          </div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span class="badge">Flagship Project</span>
+              <span class="project-status in-progress">In Progress</span>
+            </div>
+            <h3>3D Renderer in C</h3>
+            <p>
+              A low-level rendering project focused on displaying 3D objects in a
+              custom window with free camera movement.
+            </p>
+            <p>
+              The most important part of the project was optimization. Reworking
+              calculation order and render logic pushed performance from around
+              40 FPS to more than 200 FPS in heavier scenes.
+            </p>
+            <ul class="project-highlights">
+              <li>Built in C</li>
+              <li>Free camera movement</li>
+              <li>3D object rendering</li>
+              <li>Performance-focused iteration</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card glass-card reveal">
+          <div class="project-image">
+            <img src="assets/images/tmp.png" alt="Placeholder image for Wolfenstein-style game" />
+          </div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span class="badge">Solo Project</span>
+              <span class="project-status finished">Finished</span>
+            </div>
+            <h3>Wolfenstein-Style Raycasting Game</h3>
+            <p>
+              A solo project inspired by early 3D shooters, built to learn
+              raycasting and rendering logic from the ground up.
+            </p>
+            <p>
+              Beyond making it work, I focused on visual readability, lighting
+              ideas, and stronger on-screen presentation.
+            </p>
+            <ul class="project-highlights">
+              <li>Raycasting implementation</li>
+              <li>Visual readability focus</li>
+              <li>Rendering-heavy gameplay project</li>
+              <li>Built with Pygame</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card glass-card reveal">
+          <div class="project-image">
+            <img src="assets/images/tmp.png" alt="Placeholder image for sorting visualizer project" />
+          </div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span class="badge">Algorithms</span>
+              <span class="project-status finished">Finished</span>
+            </div>
+            <h3>Sorting Algorithm Visualizer</h3>
+            <p>
+              A terminal-based visualizer written in C to represent sorting
+              algorithms step by step.
+            </p>
+            <p>
+              It was built to understand algorithms through implementation and
+              visualization while keeping execution clear, simple, and efficient.
+            </p>
+            <ul class="project-highlights">
+              <li>Written in C</li>
+              <li>Terminal visualization</li>
+              <li>Algorithm-focused learning project</li>
+              <li>Solo implementation</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="leadership" class="section container">
+      <div class="section-heading reveal">
+        <p class="section-kicker">Leadership & Work Style</p>
+        <h2>Direction, structure, and execution.</h2>
+      </div>
+
+      <div class="leadership-grid">
+        <article class="glass-card reveal">
+          <h3>Team Experience</h3>
+          <p>
+            I have worked on small team-based development projects and have often
+            taken the lead role to turn ideas into concrete implementation plans.
+          </p>
+        </article>
+
+        <article class="glass-card reveal">
+          <h3>Leadership Approach</h3>
+          <p>
+            During a school game project in Unity, I led the team, helped
+            structure the work, and focused on turning available team resources
+            into efficient progress.
+          </p>
+        </article>
+
+        <article class="glass-card reveal">
+          <h3>How I Operate</h3>
+          <p>
+            I naturally tend to take responsibility for direction, organization,
+            and technical clarity when working in groups.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="mindset glass-card reveal">
+        <p class="section-kicker">Mindset</p>
+        <h2>I like building systems that make sense internally.</h2>
+        <p>
+          What matters to me is not only making software work, but understanding
+          why it works, where it slows down, and how its structure can be improved.
+        </p>
+        <p>
+          Modern software often focuses heavily on interface while neglecting user
+          experience and technical quality. I prefer building things that are
+          efficient, intentional, and well thought out.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact" class="section container">
+      <div class="contact-card glass-card reveal">
+        <div>
+          <p class="section-kicker">Contact</p>
+          <h2>Let’s build something sharp.</h2>
+          <p>
+            Replace the links below with your real profiles once your rebuilt
+            projects are ready.
+          </p>
+        </div>
+
+        <div class="contact-links">
+          <a href="https://github.com/Shiro-go">GitHub</a>
+          <a href="mailto:gosalbesadam@gmail.com">Email</a>
+          <a href="#">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>© <span id="year"></span> Shiro. Built with HTML, CSS, and JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
